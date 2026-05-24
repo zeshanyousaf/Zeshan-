@@ -1,0 +1,6 @@
+{
+  "name": "Glow-Up Tracker",
+  "description": "Premium AI-powered tracking, scoring, before/after comparison, daily challenge, future you preview and motivation feed for your ultimate transformation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
